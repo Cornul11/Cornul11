@@ -8,9 +8,9 @@
 
 ### ⚡ Recent activity:
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#1414](https://github.com/MagicStack/asyncpg/issues/1414#issuecomment-7700199916) in [MagicStack/asyncpg](https://github.com/MagicStack/asyncpg)
-2. ❗ Opened issue [#1414](https://github.com/MagicStack/asyncpg/issues/1414) in [MagicStack/asyncpg](https://github.com/MagicStack/asyncpg)
-3. 💪 Opened PR [#1413](https://github.com/MagicStack/asyncpg/pull/1413) in [MagicStack/asyncpg](https://github.com/MagicStack/asyncpg)
-4. 🗣 Commented on [#4094](https://github.com/rtk-ai/rtk/pull/4094#issuecomment-6169631203) in [rtk-ai/rtk](https://github.com/rtk-ai/rtk)
+1. 🗣 Commented on [#1414](https://github.com/MagicStack/asyncpg/issues/1414#issuecomment-7923829530) in [MagicStack/asyncpg](https://github.com/MagicStack/asyncpg)
+2. 🗣 Commented on [#1414](https://github.com/MagicStack/asyncpg/issues/1414#issuecomment-7700199916) in [MagicStack/asyncpg](https://github.com/MagicStack/asyncpg)
+3. ❗ Opened issue [#1414](https://github.com/MagicStack/asyncpg/issues/1414) in [MagicStack/asyncpg](https://github.com/MagicStack/asyncpg)
+4. 💪 Opened PR [#1413](https://github.com/MagicStack/asyncpg/pull/1413) in [MagicStack/asyncpg](https://github.com/MagicStack/asyncpg)
 5. 💪 Opened PR [#4094](https://github.com/rtk-ai/rtk/pull/4094) in [rtk-ai/rtk](https://github.com/rtk-ai/rtk)
 <!--END_SECTION:activity-->

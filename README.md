@@ -8,9 +8,9 @@
 
 ### ⚡ Recent activity:
 <!--START_SECTION:activity-->
-1. 🚀 Published release [Planet graph 2026-12-27](https://github.com/Twiki-Solutions/asw/releases/tag/graph-2026-12-27) in [Twiki-Solutions/asw](https://github.com/Twiki-Solutions/asw)
-2. 🗣 Commented on [#1414](https://github.com/MagicStack/asyncpg/issues/1414#issuecomment-7923829530) in [MagicStack/asyncpg](https://github.com/MagicStack/asyncpg)
-3. 🗣 Commented on [#1414](https://github.com/MagicStack/asyncpg/issues/1414#issuecomment-7700199916) in [MagicStack/asyncpg](https://github.com/MagicStack/asyncpg)
-4. ❗ Opened issue [#1414](https://github.com/MagicStack/asyncpg/issues/1414) in [MagicStack/asyncpg](https://github.com/MagicStack/asyncpg)
-5. 💪 Opened PR [#1413](https://github.com/MagicStack/asyncpg/pull/1413) in [MagicStack/asyncpg](https://github.com/MagicStack/asyncpg)
+1. 💪 Opened PR [#106](https://github.com/auto-sea-way/asw/pull/106) in [auto-sea-way/asw](https://github.com/auto-sea-way/asw)
+2. 🚀 Published release [Planet graph 2026-12-27](https://github.com/Twiki-Solutions/asw/releases/tag/graph-2026-12-27) in [Twiki-Solutions/asw](https://github.com/Twiki-Solutions/asw)
+3. 🗣 Commented on [#1414](https://github.com/MagicStack/asyncpg/issues/1414#issuecomment-7923829530) in [MagicStack/asyncpg](https://github.com/MagicStack/asyncpg)
+4. 🗣 Commented on [#1414](https://github.com/MagicStack/asyncpg/issues/1414#issuecomment-7700199916) in [MagicStack/asyncpg](https://github.com/MagicStack/asyncpg)
+5. ❗ Opened issue [#1414](https://github.com/MagicStack/asyncpg/issues/1414) in [MagicStack/asyncpg](https://github.com/MagicStack/asyncpg)
 <!--END_SECTION:activity-->

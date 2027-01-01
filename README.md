@@ -8,9 +8,9 @@
 
 ### ⚡ Recent activity:
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#111](https://github.com/auto-sea-way/asw/pull/111) in [auto-sea-way/asw](https://github.com/auto-sea-way/asw)
-2. 🎉 Merged PR [#112](https://github.com/auto-sea-way/asw/pull/112) in [auto-sea-way/asw](https://github.com/auto-sea-way/asw)
-3. 🎉 Merged PR [#110](https://github.com/auto-sea-way/asw/pull/110) in [auto-sea-way/asw](https://github.com/auto-sea-way/asw)
-4. 💪 Opened PR [#116](https://github.com/auto-sea-way/asw/pull/116) in [auto-sea-way/asw](https://github.com/auto-sea-way/asw)
-5. 💪 Opened PR [#115](https://github.com/auto-sea-way/asw/pull/115) in [auto-sea-way/asw](https://github.com/auto-sea-way/asw)
+1. 🎉 Merged PR [#115](https://github.com/auto-sea-way/asw/pull/115) in [auto-sea-way/asw](https://github.com/auto-sea-way/asw)
+2. 🎉 Merged PR [#111](https://github.com/auto-sea-way/asw/pull/111) in [auto-sea-way/asw](https://github.com/auto-sea-way/asw)
+3. 🎉 Merged PR [#112](https://github.com/auto-sea-way/asw/pull/112) in [auto-sea-way/asw](https://github.com/auto-sea-way/asw)
+4. 🎉 Merged PR [#110](https://github.com/auto-sea-way/asw/pull/110) in [auto-sea-way/asw](https://github.com/auto-sea-way/asw)
+5. 💪 Opened PR [#116](https://github.com/auto-sea-way/asw/pull/116) in [auto-sea-way/asw](https://github.com/auto-sea-way/asw)
 <!--END_SECTION:activity-->
